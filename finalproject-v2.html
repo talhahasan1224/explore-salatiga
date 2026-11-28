@@ -1,1 +1,294 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Salatiga</title>
+    <link rel="stylesheet" href="for_final.css"
+
+   
+</head>
+
+<body>
+    <header class="topbar">
+
+        <!--upper left  logo -->
+        <div class="Logo">
+        <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTccQ1uqZ7N6VY16Nhlx0cQaEOF2WL9yowXAt3uA1eHdA&s=10" alt="Explore Salatiga logo"></a>
+        </div>
+
+        <!--Upper center 6 options-->
+        <nav class="Center-headder" id="mainMenu">
+        <a href="#places">Places to go</a>
+        <a href="#places">Things to Do</a>
+        <a href="#events">Festivals and Events</a>
+        <a href="#inspired">Plan Your Trip</a>
+        <a href="#footer">About Us</a>
+        <a href="#stories">Updates</a>
+        <a href="loginpage-finalproject-v2.html">login</a>
+        </nav>
+
+        <!-- Upper right logo or nevigation -->
+        <div class="upper-left">
+            <img id="searchIcon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThJoMCU3qJAtgjqvf-3OfyPNV6KeX40fajc5HBhVsSNg&s=10" alt="Search">
+            <img id="langIcon"   src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkMCyjgCGpAIXNdJR08UTt38CFNY-ikcFyMZ8GisSu7towbR3FEgJl2uk&s=10" alt="Language">
+            <img id="alertIcon"  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7IN_9xLOgeUNkRhb4-l80knvMpI8vwD83PWDqh3Z-nbiMaJeMgPdlha6Y&s=10" alt="Travel alert">
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+        </div>
+    </header>
+
+
+    <div class="search-box" id="searchBox">
+        <input type="text" placeholder="Search Salatiga...">
+    </div>
+
+    <section class="hero">
+        <div class="biglogo">
+            <h1>SALATIGA</h1>
+        </div>
+        <div class="officialweb">
+            <span>Official Website of</span>
+            <span class="p2">Explore Salatiga</span>
+        </div>
+    </section>
+
+
+    <!--
+         3. LATEST STORIES
+          replace the 4 images  -->
+    <section class="lateststories" id="stories">
+        <div class="container">
+            <div class="section-head">
+                <h2>Latest Stories</h2>
+                <a href="#" class="view-more">View More</a>
+            </div>
+
+            <div class="photo-gallary">
+                <a href="#" class="story">
+                    <img src="https://picsum.photos/seed/story1/400/300" alt="Story 1">
+                    <p class="caption">Story title 1</p>
+                </a>
+                <a href="#" class="story">
+                    <img src="https://picsum.photos/seed/story2/400/300" alt="Story 2">
+                    <p class="caption">Story title 2</p>
+                </a>
+                <a href="#" class="story">
+                    <img src="https://picsum.photos/seed/story3/400/300" alt="Story 3">
+                    <p class="caption">Story title 3</p>
+                </a>
+                <a href="#" class="story">
+                    <img src="https://picsum.photos/seed/story4/400/300" alt="Story 4">
+                    <p class="caption">Story title 4</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==============================================================
+         4. SEASON HIGHLIGHTS
+         TODO: write real Salatiga highlights (NTB shows 7 places).
+    =============================================================== -->
+    <section class="highlights">
+        <div class="container">
+            <div class="section-head">
+                <h2>Season Highlights</h2>
+            </div>
+                 <div class="highlight-list">
+                <a href="#" class="highlight-item"><img src="https://picsum.photos/seed/h1/300/400" alt=""><span>Highlight 1</span></a>
+                <a href="#" class="highlight-item"><img src="https://picsum.photos/seed/h2/300/400" alt=""><span>Highlight 2</span></a>
+                <a href="#" class="highlight-item"><img src="https://picsum.photos/seed/h3/300/400" alt=""><span>Highlight 3</span></a>
+                <a href="#" class="highlight-item"><img src="https://picsum.photos/seed/h4/300/400" alt=""><span>Highlight 4</span></a>
+                <a href="#" class="highlight-item"><img src="https://picsum.photos/seed/h5/300/400" alt=""><span>Highlight 5</span></a>
+                </div>
+             </div>
+    </section>
+
+
+    <!--
+         5. PLACES TO GO  -->
+    <section class="places" id="places">
+        <div class="container">
+            <div class="section-head">
+                <h2>Places to Go</h2>
+            </div>
+
+            <!-- Tab buttons. JS: switch tabs on click (see CSS section 5) -->
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="nature">Nature</button>
+                <button class="tab-btn" data-tab="heritage">Heritage</button>
+                <button class="tab-btn" data-tab="food">Food &amp; Culture</button>
+            </div>
+
+            <!-- Tab 1 (visible at start because it has class "active") -->
+            <div class="tab-content active" id="nature">
+                <div class="place-card"><img src="https://picsum.photos/seed/p1/400/300" alt=""><h3>Place name</h3><p>Short description.</p></div>
+                <div class="place-card"><img src="https://picsum.photos/seed/p2/400/300" alt=""><h3>Place name</h3><p>Short description.</p></div>
+                <div class="place-card"><img src="https://picsum.photos/seed/p3/400/300" alt=""><h3>Place name</h3><p>Short description.</p></div>
+            </div>
+
+            <!-- Tab 2 -->
+            <div class="tab-content" id="heritage">
+                <div class="place-card"><img src="https://picsum.photos/seed/p4/400/300" alt=""><h3>Place name</h3><p>Short description.</p></div>
+                <div class="place-card"><img src="https://picsum.photos/seed/p5/400/300" alt=""><h3>Place name</h3><p>Short description.</p></div>
+            </div>
+
+            <!-- Tab 3 -->
+            <div class="tab-content" id="food">
+                <div class="place-card"><img src="https://picsum.photos/seed/p6/400/300" alt=""><h3>Place name</h3><p>Short description.</p></div>
+                <div class="place-card"><img src="https://picsum.photos/seed/p7/400/300" alt=""><h3>Place name</h3><p>Short description.</p></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==============================================================
+         6. EVENTS & FESTIVALS
+         TODO: put real event names and dates.
+    =============================================================== -->
+    <section class="events" id="events">
+        <div class="container">
+            <div class="section-head">
+                <h2>Events &amp; Festivals</h2>
+                <a href="#" class="view-more">View All</a>
+            </div>
+
+            <div class="event-list">
+                <a href="#" class="event-card">
+                    <div class="event-date">24<br>December</div>
+                    <h3>Dance</h3>
+                </a>
+                <a href="#" class="event-card">
+                    <div class="event-date">24<br>January</div>
+                    <h3>Singing</h3>
+                </a>
+                <a href="#" class="event-card">
+                    <div class="event-date">24<br>February</div>
+                    <h3>Sleeping</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==============================================================
+         7. GET INSPIRED
+         TODO: 4 big banners that link to pages/ideas.
+    =============================================================== -->
+    <section class="inspired" id="inspired">
+        <div class="container">
+            <div class="section-head">
+                <h2>Get Inspired from Creator</h2>
+            </div>
+
+            <div class="inspired-list">
+                <a href="#" class="inspired-item"><img src="https://picsum.photos/seed/i1/400/500" alt=""><h3>Be part of a local festival</h3></a>
+                <a href="#" class="inspired-item"><img src="https://picsum.photos/seed/i2/400/500" alt=""><h3>Meet the local people</h3></a>
+                <a href="#" class="inspired-item"><img src="https://picsum.photos/seed/i3/400/500" alt=""><h3>Explore the nature</h3></a>
+                <a href="#" class="inspired-item"><img src="https://picsum.photos/seed/i4/400/500" alt=""><h3>Taste the local food</h3></a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==============================================================
+         8. #Inspiredfrom local
+         NTB uses Instagram embeds. Simple pictures are fine for a project.
+    =============================================================== -->
+    <section class="Local">
+        <div class="container">
+            <div class="section-head">
+                <h2>Experience from Local</h2>
+            </div>
+
+            <div class="social-grid">
+                <img src="https://picsum.photos/seed/s1/300/300" alt="">
+                <img src="https://picsum.photos/seed/s2/300/300" alt="">
+                <img src="https://picsum.photos/seed/s3/300/300" alt="">
+                <img src="https://picsum.photos/seed/s4/300/300" alt="">
+                <img src="https://picsum.photos/seed/s5/300/300" alt="">
+                <img src="https://picsum.photos/seed/s6/300/300" alt="">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Extras -->
+    <section class="other-links">
+        <div class="container">
+            <div class="section-head">
+                <h2>Extras</h2>
+            </div>
+            <footer id="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- Column 1: logo + about text -->
+            <div class="footer-about">
+                <img src="https://picsum.photos/seed/salatiga-logo/100/100" alt="Explore Salatiga logo" class="footer-logo"> <!-- TODO: your logo -->
+            </div>
+            <div>
+                <h4>Other Sites</h4>
+                <ul>
+                    <li><a href="#">Share Your Story</a></li>
+                    <li><a href="#">Photo Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Explore Salatiga. All rights reserved.</p>
+            <p>Site by:Malvin-Talha-Briand</p> 
+        </div>
+    </div>
+</footer>
+            
+           
+
+
+
+            
+        </div>
+    </section>
+
+
+    <!-- ==============================================================
+         10. FOOTER
+         TODO: write your own "about" text and real social links.
+    =============================================================== -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Short descrption</h4>
+                    <p>Write 2-3 sentences about the website and about Salatiga here.</p>
+                </div>
+
+                <div>
+                    <h4>Explore Salatiga</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Find Us On</h4>
+                    <ul>
+                        <li><a href="https://fti.uksw.edu/">Facebook</a></li>
+                        <li><a href="https://www.instagram.com/fti.uksw">Instagram</a></li>
+                        <li><a href="https://www.youtube.com/@fti_uksw">YouTube</a></li>
+                        <li><a href="http://www.tiktok.com/@ftiuksw">Tiktok</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            
+        </div>
+    </footer>
+
+</body>
+</html>
